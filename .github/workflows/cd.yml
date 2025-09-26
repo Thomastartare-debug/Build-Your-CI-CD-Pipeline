@@ -27,4 +27,4 @@ jobs:
           context: .
           file: ./Dockerfile
           push: true
-          tags: jedha/calculator:latest
+          tags: thomastart/build_your_ci_cd_pipeline
